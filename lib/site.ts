@@ -153,11 +153,14 @@ export const documents = [
   { title: "Реквизиты компании", desc: "Полные реквизиты для договоров и оплаты.", format: "PDF", href: "" },
 ];
 
+// Порядок ссылок совпадает с порядком секций на странице (app/page.tsx),
+// а href указывают на реальные id секций. При добавлении/удалении секции
+// синхронизируйте этот список.
 export const navLinks = [
   { href: "#complexes", label: "Комплексы" },
+  { href: "#mortgage", label: "Сервисы" },
   { href: "#about", label: "О компании" },
-  { href: "#mortgage", label: "Ипотека" },
-  { href: "#faq", label: "Вопросы" },
+  { href: "#news", label: "Новости" },
   { href: "#contacts", label: "Контакты" },
 ];
 
